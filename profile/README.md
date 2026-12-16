@@ -1,4 +1,4 @@
-[![0xff](0xff.png)](https://0xff.ai/)
+[![0xff](https://raw.githubusercontent.com/0xff-ai/.github/587efec992efeffe07d2d58365e4a8fe8b24266d/profile/0xff.png)](https://0xff.ai/)
 
 0xff is an independent engineering lab building systems for humans and autonomous machines.
 
