@@ -1,26 +1,18 @@
-# 0xff
+0xff is an independent engineering lab building systems for humans and autonomous machines.
 
-0xff is an independent engineering lab building load-bearing primitives for the agentic software stack.
+We’re interested in the foundations of computing that agents increasingly depend on. How they access information, interact with external systems, coordinate with one another, and operate within boundaries we can enforce and verify.
 
-We are focused on the boundary where filesystems, execution, identity, authorization, networking, sandboxing, and observability stop being background infrastructure and become collaboration surfaces for humans and agents.
+A system can now grow faster than our understanding of it. And the further we venture from the code we write ourselves, the more precious its legibility becomes. We build tools for agentic engineering in the hope that what we can understand will grow alongside what we can create.
 
-## Current work
+Our current work spans filesystems, developer tools, distributed execution, and capability-based isolation.
 
-- filesystems as a universal substrate
-- verifiable, deterministic p2p agent interactions
-- self-hosted long-running agentic infra
-- capability-oriented sandboxing models
-- fluid surfaces for agent/human collaboration
+[![](interference.svg)](https://0xff.ai/)
 
-## Projects
+## current explorations
 
-[`omnifs`](https://github.com/0xff-ai/omnifs)  
-A secure filesystem for accessing services, APIs, and tools as local files and directories.
-
-`arena0`  
-A Wasm-based framework for deterministic p2p agent interactions.
-
-## Elsewhere
-
-- https://0xff.ai
-- raul@0xff.ai
+- keeping [large codebases](https://0xff.ai/#spinal) legible as they change
+- preserving [design intent](https://0xff.ai/#ael) in machine-checkable specifications
+- [filesystems](https://0xff.ai/#omnifs) as a universal interface to software
+- [shared workspaces](https://0xff.ai/#converging) for humans and agents
+- [capability-based isolation](https://0xff.ai/#sculpting) for long-running agents
+- [independent verification](https://0xff.ai/#arena0) of each step in a shared program
