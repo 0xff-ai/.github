@@ -1,3 +1,5 @@
+[![0xff](0xff.png)](https://0xff.ai/)
+
 0xff is an independent engineering lab building systems for humans and autonomous machines.
 
 We’re interested in the foundations of computing that agents increasingly depend on. How they access information, interact with external systems, coordinate with one another, and operate within boundaries we can enforce and verify.
@@ -5,8 +7,6 @@ We’re interested in the foundations of computing that agents increasingly depe
 A system can now grow faster than our understanding of it. And the further we venture from the code we write ourselves, the more precious its legibility becomes. We build tools for agentic engineering in the hope that what we can understand will grow alongside what we can create.
 
 Our current work spans filesystems, developer tools, distributed execution, and capability-based isolation.
-
-[![](interference.svg)](https://0xff.ai/)
 
 ## current explorations
 
